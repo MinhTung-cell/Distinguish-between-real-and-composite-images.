@@ -1,0 +1,4 @@
+Model,Test gốc,JPEG Q=85,JPEG Q=75
+M1_cnn_ela,0.8072,0.1695,0.1695
+M3_effnetb0,0.8616,0.6858,0.6544
+M4_tristream_cbam,0.8845,0.3737,0.319
